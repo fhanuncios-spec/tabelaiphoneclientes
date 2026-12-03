@@ -596,6 +596,7 @@
     .store-badge.sena{background:var(--sena);}
     .store-badge.br10{background:var(--br10);}
     .store-badge.anil{background:var(--anil);}
+    .store-badge.dream{background:#102a56;color:#fff;}
 
     .block-sub{
       font-size:12px;
@@ -2072,7 +2073,6 @@ UPGRADES
 📍 iPhone 13 PRO MAX - (UPGRADE) 256GB AZUL (bateria 100 COM CAIXA) R$ 3600,00
 📍 iPhone 14 PRO MAX - (UPGRADE) 128gb PRETO / DOURADO (bateria 87 COM CAIXA) R$ 3700,00
 📍 iPhone 14 PRO MAX - (UPGRADE) 128gb PRETO AB (bateria 100 sem CAIXA) R$ 3600,00
-📍 iPhone 15 PRO - (UPGRADE) 128GB NATURAL (bateria 100 SEM CAIXA) R$ 3900,00
 `;
 
 const RAW_MANGA = String.raw`
@@ -2511,6 +2511,52 @@ const RAW_ATACADAO_TAQUARA = String.raw`
 📦 Estoque disponível para retirada!
 
 🤝 Quer garantir suas peças? Chama no privado e bora fechar negócio! 🔥
+`;
+
+const RAW_DREAM = String.raw`
+LACRADOS
+
+📍 iPhone 15 128GB
+Azul — R$ 4.300,00
+
+📍 iPhone 17 Pro 256GB
+Laranja — R$ 7.800,00
+
+📍 iPhone 17 Pro Max 256GB
+Laranja — R$ 8.100,00
+
+📍 iPhone 17 Pro Max 256GB
+Azul — R$ 8.200,00
+
+📍 iPhone 17 Pro Max 256GB
+Branco — R$ 8.550,00
+
+📍 iPhone 17 Pro Max 512GB
+Laranja — R$ 9.200,00
+
+📍 iPhone 17 Pro Max 512GB
+Branco — R$ 9.450,00 — Promoção
+
+📍 iPhone 18 Pro 256GB
+Preto — R$ 8.900,00
+
+📍 iPhone 18 Pro 256GB
+Azul — R$ 8.900,00
+
+📍 iPhone 18 Pro Max 256GB
+Azul — R$ 9.400,00
+
+📍 iPhone 18 Pro Max 256GB
+Bordô — R$ 9.500,00
+
+📍 iPhone 18 Pro Max 256GB
+Preto — R$ 9.300,00
+
+📍 iPhone 18 Pro Max 256GB
+Branco — R$ 9.400,00
+
+📍 iPhone 18 Pro Max 512GB
+Azul — R$ 11.300,00
 `;
 
 const RAW_ATACADAO_TAQUARA_SEMINOVOS = String.raw`
@@ -5223,6 +5269,11 @@ function render(){
   parsedAtacadao.data.SEMINOVOS =
     parsedAtacadaoSeminovos.data.SEMINOVOS;
 
+  const parsedDream = parseList(
+    RAW_DREAM,
+    "DREAM"
+  );
+
   const parsedLists = [
     parsedUpgrades,
     parsedManga,
@@ -5230,7 +5281,8 @@ function render(){
     parsedQuality,
     parsedSena,
     parsedBr10,
-    parsedAtacadao
+    parsedAtacadao,
+    parsedDream
   ];
 
   parsedLists.forEach(parsed => {
@@ -5303,6 +5355,14 @@ function render(){
       badgeClass:"anil",
       icon:"📍",
       cardTone:"anil"
+    },
+    {
+      parsed:parsedDream,
+      key:"DREAM",
+      title:"DREAM",
+      badgeClass:"dream",
+      icon:"",
+      cardTone:"tech"
     }
   ];
 
