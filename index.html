@@ -2063,37 +2063,41 @@ function normalizeLine(value){
 
 const RAW_UPGRADES = String.raw`
 UPGRADES
-📍 iPhone 11 - (UPGRADE) 128gb preto (bateria 100 msg COM CAIXA) R$ 1700,00
 📍 iPhone 12 - (UPGRADE) 64gb preto (bateria 100 COM CAIXA) R$ 1750,00
 📍 iPhone 13 - (UPGRADE) 256gb PRETO (bateria 100 COM CAIXA) R$ 2550,00
 📍 iPhone 13 PRO MAX - (UPGRADE) 128GB branco / preto (bateria 100 sem CAIXA) R$ 3100,00
 📍 iPhone 14 PRO MAX - (UPGRADE) 128gb PRETO  (bateria 87 COM CAIXA) R$ 3700,00
 📍 iPhone 14 PRO MAX - (UPGRADE) 128gb PRETO AB (bateria 100 sem CAIXA) R$ 3600,00
 📍 iPhone 15 PRO MAX - (UPGRADE) 256gb natural (bateria 100 com CAIXA) R$ 4600,00
-📍 iPhone 15 PRO MAX - (UPGRADE) 256gb azul (bateria 100 com CAIXA) R$ 4400,00
 📍 iPhone 17 PRO - (UPGRADE) 256GB LARANJA (bateria 98 COM CAIXA garantia maio 27) R$ 6500,00
 `;
 
 const RAW_MANGA = String.raw`
 IPHONE LACRADO
 
-iPhone 17 Pro Max – 256GB
-Laranja R$ 8.150,00
-
 iPhone 18 Pro – 256GB
 Azul R$ 8.950,00 AMERICANO
+
+iPhone 18 Pro – 256GB
 Preto R$ 8.950,00 AMERICANO
-Silver R$ 8.950,00 AMERICANO
-Bordo R$ 9.000,00 AMERICANO
 
 iPhone 18 Pro Max – 256GB
-PRETO R$ 9.350,00 AMERICANO
-BORDO R$ 9.550,00 AMERICANO
-Azul R$ 9.450,00 AMERICANO
-Silver R$ 9.450,00 AMERICANO
+PRETO R$ 9.250,00 AMERICANO
+
+iPhone 18 Pro Max – 256GB
+BORDO R$ 9.500,00 AMERICANO
+
+iPhone 18 Pro Max – 256GB
+Azul R$ 9.350,00 AMERICANO
+
+iPhone 18 Pro Max – 256GB
+Silver R$ 9.400,00 AMERICANO
 
 iPhone 18 Pro Max – 512GB
-BORDO R$ 11.400,00 AMERICANO
+BORDO R$ 11.300,00 AMERICANO
+
+iPhone 18 Pro Max – 512GB
+Silver R$ 11.250,00 AMERICANO
 
 IPHONE SEMINOVOS📱
 
@@ -2113,13 +2117,17 @@ IPHONE SEMINOVOS📱
 
 📍 iPhone 14 pro Max - 128 grade A roxo ( bateria 100 ) R$ 3.850,00
 
+📍 iPhone 14 pro Max - 256 grade A preto ( bateria 100 ) R$ 4.000,00
+
 📍 iPhone 15-128gb grade Ab preto / azul ( bateria 90 a 💯) R$ 3.200,00
 
 📍 iPhone 15-128gb grade A azul / preto e rosa ( bateria 90 a 💯) R$ 3.300,00
 
 📍 iPhone 15 pro - 128 grade A branco ( bateria 85 a 100 ) R$ 4.100,00
 
-📍 iPhone 15 pro Max - 256 grade A preto e azul ( bateria 85 a 100 ) R$ 4.650,00
+📍 iPhone 15 pro Max - 256 grade A preto e azul ( bateria 85 a 100 ) R$ 4.700,00
+
+📍 iPhone 15 pro Max - 256 grade A natural e branco ( bateria 85 a 100 ) R$ 4.800,00
 
 📍 iPhone 16e-128gb grade A branco e preto ( bateria 90 a 100 ) R$ 3.150,00
 
@@ -2153,13 +2161,14 @@ APARELHOS GRADE A
 📲 12 PRO 512GB 🩶
 💵 R$ 2.600,00
 
+📲 13 PRO 128GB 🧡
+💵 R$ 2.850,00
+
 📲 13 PRO 512GB 💚
 💵 R$ 3.230,00
 
 📲 14 128GB 💜💙❤️💛🖤
 💵 R$ 2.500,00
-
-📲 14 128GB 
 🤍 R$ 2.600,00
 
 📲 14 256GB ❤️🖤
@@ -2169,15 +2178,11 @@ APARELHOS GRADE A
 💵 R$ 2.700,00
 
 📲 14 PRO 128GB 💜🖤
-💜🖤 R$ 3.200,00
-
-📲 14 PRO 128GB 
+💵 R$ 3.200,00
 🧡🤍 R$ 3.300,00
 
 📲 14 PRO 256GB 💜🖤
 💵 R$ 3.400,00
-
-📲 14 PRO 256GB 💜🖤
 🧡 R$ 3.500,00
 
 📲 14 PRO 512GB 🖤
@@ -2185,8 +2190,6 @@ APARELHOS GRADE A
 
 📲 14 PM 128GB 💜🖤
 💵 R$ 3.700,00
-
-📲 14 PM 128GB 💜🖤
 🤍 R$ 3.800,00
 
 📲 14 PM 256GB 💜
@@ -2222,7 +2225,7 @@ APARELHOS GRADE A
 📲 16e 128GB 🖤
 💵 R$ 2.950,00
 
-📲 16 PLUS 128GB 💙🩷
+📲 16 PLUS 128GB 💙
 💵 R$ 4.400,00
 
 📲 16 PRO 128GB 🖤🧡🤍
@@ -2278,11 +2281,6 @@ OBS: NÃO TRABALHAMOS COM CHINA🇨🇳
 💰 2.899,00
 🩵 Azul
 🩶 Grafite
-————————————————————
-📱13 Pro Max 128gb 🇺🇸
-🔋85% ha 100%
-💰 3.099,00
-🧡 Gold - camera trocada mais nao calibra / funciona tudo normal
 ————————————————————
 📱14 128gb 🇺🇸
 🔋85% ha 100%
@@ -2387,7 +2385,7 @@ OBS: NÃO TRABALHAMOS COM CHINA🇨🇳
 💙 Azul
 ————————————————————
 📱15 Pro Max 512gb 🇺🇸
-🔋85% ha 100%
+🔋100%
 💰 4.799,00
 🖤 Preto
 ————————————————————
@@ -2408,9 +2406,8 @@ OBS: NÃO TRABALHAMOS COM CHINA🇨🇳
 🖤 Preto
 ————————————————————
 📱16 Pro 128gb 🇺🇸
-🔋89% e 90%
+🔋90%
 💰 4.750,00
-🤍 Branco
 🧡 Desert
 ————————————————————
 📱16 Pro 256gb 🇺🇸
@@ -2425,8 +2422,6 @@ OBS: NÃO TRABALHAMOS COM CHINA🇨🇳
 💰 5.599,00
 🖤 Preto
 🩶 Natural
-🤍 Branco
-🧡 Desert
 `;
 
 const RAW_BR10 = String.raw`
@@ -2590,16 +2585,15 @@ LACRADOS
 🔵 Azul — R$ 8.200,00
 
 📱 iPhone 17 Pro Max 256GB
-⚪️ Branco — R$ 8.550,00
+⚪️ Branco — R$ 8.600,00
 
 📱 iPhone 17 Pro Max 512GB
-🟠 Laranja — R$ 9.200,00
-
-📱 iPhone 17 Pro Max 512GB
-⚪️ Branco — R$ 9.400,00
+⚪️ Branco — R$ 9.500,00
 
 📱 iPhone 18 Pro 256GB
 ⚫️ Preto — R$ 8.900,00
+🟣 Bordo — R$ 8.900,00
+🔵 Azul — R$ 8.900,00
 
 📱 iPhone 18 Pro 256GB
 ⚪️ Branco — R$ 8.950,00
@@ -2617,10 +2611,17 @@ LACRADOS
 🟣 Bordo — R$ 9.500,00
 
 📱 iPhone 18 Pro Max 512GB
-⚫️ Preto — R$ 11.300,00
+⚫️ Preto — R$ 11.200,00
+
+📱 iPhone 18 Pro Max 512GB
+🔵 Azul — R$ 11.150,00
+
+📱 iPhone 18 Pro Max 512GB
+🟣 Bordo — R$ 11.250,00
 
 📱 iPhone Duo 256GB
 ⚫️ Preto — R$ 15.800,00
+⚪️ Branco — R$ 15.800,00
 
 ━━━━━━━━━━━━━━━
 iPad (A16) Wi-Fi
@@ -2631,8 +2632,6 @@ MacBook Neo 8/256gb
 
 MacBook Neo 8/256gb
 ⚪️ Branco — R$ 6.000,00
-
-📍 Retirada: Taquara — RJ 🔥
 `;
 
 const RAW_ATACADAO_TAQUARA_SEMINOVOS = String.raw`
